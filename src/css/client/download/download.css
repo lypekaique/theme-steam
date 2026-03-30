@@ -1,0 +1,423 @@
+/* ═══════════════════════════════════════════════
+   DOWNLOADS — sidebar bar + full downloads page
+   Background transparent so the theme gradient shows through
+   ═══════════════════════════════════════════════ */
+
+
+/* ═══════════════════════════════════════════════
+   SIDEBAR DOWNLOAD BAR
+   ═══════════════════════════════════════════════ */
+
+/* Main download indicator container — transparent + blur */
+._2EQ7ghgqIdjKv9jsQC0Zq9 {
+    -webkit-backdrop-filter: blur(12px) saturate(1.3) !important;
+    border-radius: 6px !important;
+    padding: 6px 8px !important;
+    margin: 0 4px !important;
+}
+
+/* Download status text in sidebar */
+._3wJnTtcTLEp0R7eQj_mK8Y {
+    color: rgba(255, 255, 255, 0.7) !important;
+    font-size: 11px !important;
+}
+
+/* Hide the game image thumbnail in sidebar download bar */
+._2VtAqT03BpBsVdmxwptn9D ._1KrJ3sFAqPBN9mfpaNTU5F:has(img) {
+    display: none !important;
+}
+
+/* Download text row */
+._1xCcFYWIrJ7W8WRDmGvR3y {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+}
+
+/* Percentage — highlighted */
+._1sCy-pm412Smb0wJx0W-4._1-TLiuTZBQNz2fvBGj6aq- {
+    color: rgb(var(--theme-green)) !important;
+    font-weight: 700 !important;
+    font-size: 13px !important;
+}
+
+/* Download count text */
+._1sCy-pm412Smb0wJx0W-4:not(._1-TLiuTZBQNz2fvBGj6aq-) {
+    color: rgba(255, 255, 255, 0.7) !important;
+    font-size: 11px !important;
+}
+
+/* Progress bar container (sidebar) */
+._3szjUMH5QeRwtXAsLRcWt9 {
+    background: rgba(255, 255, 255, 0.08) !important;
+    border-radius: 3px !important;
+    height: 4px !important;
+    overflow: hidden !important;
+    margin-top: 4px !important;
+}
+
+/* Progress bar fill — theme green */
+._3szjUMH5QeRwtXAsLRcWt9::after {
+    background: rgb(var(--theme-green)) !important;
+    border-radius: 3px !important;
+}
+
+
+/* ═══════════════════════════════════════════════
+   DOWNLOADS PAGE — transparent background
+   ═══════════════════════════════════════════════ */
+
+/* Main downloads page container — transparent */
+.RGNMWtyj73_-WdhflrmuY {
+    background: transparent !important;
+}
+
+/* Layout wrapper */
+._3WJCt_OkjPA6npxOtguSt5 {
+    background: transparent !important;
+}
+
+/* Left panel */
+._2CmrnGY-Amtd83ScJkFvx2 {
+    background: transparent !important;
+}
+
+/* Right panel */
+._3BFcmjAaMyP6GTPwc0VyWi {
+    background: transparent !important;
+    box-sizing: border-box !important;
+}
+
+/* Inner container */
+._2Dd4T78PcCTUVgOtDGFY5j {
+    background: transparent !important;
+}
+
+._2Nq6ov7A1hGcHXVOXNt_OE {
+    background: transparent !important;
+}
+
+._1bq4x9pa4-9RLY-dXWUZTp {
+    background: transparent !important;
+}
+
+._373v1eWNyaPKhgnea9FZSt {
+    background: transparent !important;
+}
+
+/* Queue list area */
+._1l0LmmqDUXH19SjfELddn7 {
+    background: transparent !important;
+}
+
+.Z6wLCsR5it0hjFblgrb6 {
+    background: transparent !important;
+}
+
+._1ugNiylO2vKXhirsGocAxa {
+    background: transparent !important;
+}
+
+/* Separator line */
+.SEmVpmXrYVl3OxL1sDFTg {
+    background: rgba(255, 255, 255, 0.06) !important;
+}
+
+
+/* ═══ Section Containers (Ativo, A seguir, Agendados, etc.) ═══ */
+._3Mbhnlk1Go2j8yCdjthzc7 {
+    background: rgba(var(--theme-color-1), 0.3) !important;
+    backdrop-filter: blur(8px) !important;
+    -webkit-backdrop-filter: blur(8px) !important;
+    border: 1px solid rgba(255, 255, 255, 0.06) !important;
+    border-radius: 8px !important;
+    padding: 12px !important;
+    margin-bottom: 8px !important;
+}
+
+/* Section headers */
+._3A_c3YHYd4YIjA8Y-olnPl {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06) !important;
+    padding-bottom: 8px !important;
+    margin-bottom: 8px !important;
+}
+
+/* Section title text */
+.TK9wvF55dyA6RcOclozC8 {
+    color: rgba(255, 255, 255, 0.9) !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    font-size: 12px !important;
+    letter-spacing: 0.8px !important;
+}
+
+/* Section count */
+._1CGnw50aAma6AYKF51Qzsm {
+    color: rgba(255, 255, 255, 0.4) !important;
+    font-weight: 400 !important;
+}
+
+/* Empty queue message */
+._1nCT-M7nZcoNzedbVzbXha {
+    color: rgba(255, 255, 255, 0.3) !important;
+    font-size: 12px !important;
+    padding: 8px 0 !important;
+}
+
+
+/* ═══ Active Download Item ═══ */
+
+/* Active download container */
+._21P7c4MWmsU2QSZeL-uyZo {
+    background: rgba(var(--theme-color-1), 0.25) !important;
+    border: 1px solid rgba(255, 255, 255, 0.06) !important;
+    border-radius: 8px !important;
+    padding: 8px !important;
+    margin-bottom: 4px !important;
+    transition: background 0.15s ease !important;
+}
+
+._21P7c4MWmsU2QSZeL-uyZo:hover {
+    background: rgba(var(--theme-color-5), 0.3) !important;
+}
+
+/* Download item inner */
+._1VNuYHM6BPBOJspC6zPf5r {
+    background: transparent !important;
+}
+
+/* Active download item highlight */
+._1VNuYHM6BPBOJspC6zPf5r.IbePLaw-vSvhG1GTenYFg {
+    background: transparent !important;
+}
+
+
+/* ═══ Download Chart ═══ */
+
+/* Chart outer container */
+._3KDkLoCR8OM8xfdQysKn9t {
+    background: rgba(var(--theme-color-1), 0.2) !important;
+    border-radius: 8px !important;
+    border: 1px solid rgba(255, 255, 255, 0.06) !important;
+    padding: 12px !important;
+}
+
+/* Hero image inside chart — hide */
+._3KDkLoCR8OM8xfdQysKn9t ._3WauYi7bNDSGIogMLPVYES {
+    display: none !important;
+}
+
+/* Chart bars — theme green */
+._3raSL6OYLHmLlbF96kGtnr.OS07NfYlp6v-Eh5oQ7dwn {
+    fill: rgba(var(--theme-green), 0.4) !important;
+}
+
+/* Chart line path */
+._3H2JWLH8rucdSC1XVZ7Xdk {
+    stroke: rgb(var(--theme-green)) !important;
+    stroke-width: 1.5 !important;
+    fill: none !important;
+}
+
+/* Average line */
+._10Culn1h2NcqjUXJQdhPFm {
+    stroke: rgba(var(--theme-accent-1), 0.4) !important;
+}
+
+/* Background bars */
+._11-Rkuw-wyusZu8aqrPY45 {
+    fill: transparent !important;
+}
+
+
+/* ═══ Stats Row (Rede, Máxima, Armazenamento) ═══ */
+._20JlDJD9-uoCjNLGp_8mY6 {
+    background: transparent !important;
+}
+
+._26UBk-6weCeV-VClfXNWJZ {
+    padding: 4px 0 !important;
+}
+
+/* Stat label */
+._1iulCOMUxV6sBbqoKo_yXw {
+    color: rgba(255, 255, 255, 0.5) !important;
+    font-size: 11px !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+}
+
+/* Stat value */
+.eXF8xL2LUtzeWMbK-FSRz {
+    color: rgba(255, 255, 255, 0.9) !important;
+    font-weight: 600 !important;
+}
+
+/* Stat icon — network (green) */
+._3PLc4OJQTCKFtmy81QMYv5._33jqEbo2sBXJZ08w9BkdEM {
+    color: rgb(var(--theme-green)) !important;
+}
+
+/* Storage icon (blue) */
+._3PLc4OJQTCKFtmy81QMYv5._1QHr4A7EN2DgQfJIdu3rTh {
+    color: rgb(var(--theme-accent-1)) !important;
+}
+
+
+/* ═══ Progress Bar (inside downloads page) ═══ */
+._25YVDTaClw6Y2COPsU0UaV {
+    background: rgba(255, 255, 255, 0.08) !important;
+    border-radius: 4px !important;
+    overflow: hidden !important;
+}
+
+/* Progress bar fill */
+._1FnTqlsi2_-TJf1d5apoS6 {
+    background: rgb(var(--theme-green)) !important;
+    border-radius: 4px !important;
+}
+
+/* Paused text */
+._3WavcSX0NkHlBh5fICWKyB {
+    color: rgb(var(--theme-yellow)) !important;
+    font-weight: 600 !important;
+}
+
+/* Percentage text in progress row */
+.FuJLsEk_Umr68UjGanMno {
+    color: rgba(255, 255, 255, 0.5) !important;
+}
+
+
+/* ═══ Download Item Info ═══ */
+
+/* Download item title */
+._35eOQ6EeVHNV5HGBrJ1-Vu {
+    color: rgba(255, 255, 255, 0.95) !important;
+    font-weight: 600 !important;
+}
+
+/* Download size info */
+.sv3ZHPWbrD7yjwx5Mi3u5 {
+    color: rgba(255, 255, 255, 0.5) !important;
+    font-size: 12px !important;
+}
+
+/* Downloaded amount */
+._1dHjjSl-57o1KQsQ1m1HSA._3WavcSX0NkHlBh5fICWKyB {
+    color: rgb(var(--theme-green)) !important;
+}
+
+/* Total size */
+._1dHjjSl-57o1KQsQ1m1HSA._2ckIrOaAwEey3RdOBG-FJS {
+    color: rgba(255, 255, 255, 0.7) !important;
+}
+
+/* Completion time */
+._1SyggnJY6qbRSmbZpkK3-H {
+    color: rgba(255, 255, 255, 0.4) !important;
+    font-size: 11px !important;
+}
+
+
+/* ═══ Action Buttons ═══ */
+
+/* Resume/pause/cancel buttons */
+._3oavRVhIS9tC3vBsFT4Ggi {
+    background: rgba(var(--theme-color-2), 0.5) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    border-radius: 6px !important;
+    color: rgba(255, 255, 255, 0.7) !important;
+    backdrop-filter: blur(8px) !important;
+}
+
+._3oavRVhIS9tC3vBsFT4Ggi:hover {
+    background: rgba(var(--theme-color-5), 0.5) !important;
+    color: rgba(255, 255, 255, 0.95) !important;
+}
+
+/* "Clear all" button */
+._1GdR5LbENV7LOGROJBxohI {
+    background: rgba(var(--theme-color-2), 0.4) !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    border-radius: 4px !important;
+    color: rgba(255, 255, 255, 0.6) !important;
+    font-size: 11px !important;
+}
+
+._1GdR5LbENV7LOGROJBxohI:hover {
+    background: rgba(var(--theme-color-5), 0.5) !important;
+    color: rgba(255, 255, 255, 0.9) !important;
+}
+
+
+/* ═══ Settings gear button ═══ */
+.lzk4zNVWG2zPV5Mk_o5GL .DialogButton {
+    background: rgba(var(--theme-color-2), 0.4) !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    color: rgba(255, 255, 255, 0.5) !important;
+    backdrop-filter: blur(8px) !important;
+}
+
+.lzk4zNVWG2zPV5Mk_o5GL .DialogButton:hover {
+    color: rgba(255, 255, 255, 0.9) !important;
+    background: rgba(var(--theme-color-5), 0.4) !important;
+}
+
+/* Drag handle icon */
+._14DhZoqwtCm4l0yDeN6QZe {
+    color: rgba(255, 255, 255, 0.3) !important;
+}
+
+
+/* ═══ Auto-update badge ═══ */
+._117rQTHH1RIewY7sSlvg3Z {
+    color: rgba(var(--theme-green), 0.7) !important;
+    font-size: 11px !important;
+}
+
+
+/* ═══ Bottom bar — drag to collections ═══ */
+._3IWn-2rn7x98o5fDd0rAxb {
+    background: rgba(var(--theme-color-1), 0.6) !important;
+    backdrop-filter: blur(12px) !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.06) !important;
+}
+
+._1XmVtR1hMvJmgGg2ltacUl {
+    color: rgba(255, 255, 255, 0.35) !important;
+    font-size: 11px !important;
+}
+
+
+/* ═══ Bottom status bars ═══ */
+._37MAYpIjl0IDA1xVhhsuX8 {
+    background: transparent !important;
+}
+
+/* URL bar at bottom */
+._1bGewp3tfzqAF6fVTFFUOz {
+    background: transparent !important;
+}
+
+
+/* ═══ Play button inside completed download ═══ */
+._21P7c4MWmsU2QSZeL-uyZo .sQZ70orTPi-ELUlaS-ywR {
+    background: transparent !important;
+}
+
+._21P7c4MWmsU2QSZeL-uyZo ._3ydigb6zZAjJ0JCDgHwSYA {
+    background: rgba(var(--theme-green), 0.15) !important;
+    border: 1px solid rgba(var(--theme-green), 0.4) !important;
+    border-radius: 6px !important;
+}
+
+._21P7c4MWmsU2QSZeL-uyZo ._3ydigb6zZAjJ0JCDgHwSYA:hover {
+    background: rgba(var(--theme-green), 0.25) !important;
+    border-color: rgba(var(--theme-green), 0.7) !important;
+}
+
+._21P7c4MWmsU2QSZeL-uyZo ._33cnXIqTRgRr49_FNXIHj6 {
+    color: rgb(var(--theme-green)) !important;
+}
+

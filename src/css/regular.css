@@ -1,0 +1,8 @@
+/* ═══════════════════════════════════════════════
+   regular.css — Global styles (loaded on ALL windows)
+   ═══════════════════════════════════════════════ */
+@import url("./shared/scrollbar.css");
+@import url("./shared/controls.css");
+@import url("./shared/dropdown.css");
+@import url("./shared/dialog.css");
+@import url("./client/popups/contextmenu.css");

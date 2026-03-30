@@ -1,0 +1,247 @@
+/* ═══════════════════════════════════════════════
+   FRIENDS LIST — uses REAL Steam class names
+   ═══════════════════════════════════════════════ */
+
+/* ═══ Context Menu Arrow — inline next to the name ═══ */
+.ContextMenuButton {
+    position: relative !important;
+    right: unset !important;
+    top: unset !important;
+    transform: none !important;
+    opacity: 0.4 !important;
+    transition: opacity 0.15s ease !important;
+    z-index: 2 !important;
+    pointer-events: auto !important;
+    flex-shrink: 0 !important;
+    margin-left: 4px !important;
+}
+.friend:hover .ContextMenuButton,
+.currentUserContainer:hover .ContextMenuButton {
+    opacity: 1 !important;
+}
+/* Name row — flex to keep arrow next to name */
+._4ZTzGZ5TTgFyfw1DcXLXS {
+    position: relative !important;
+    display: flex !important;
+    align-items: center !important;
+}
+
+/* ═══ Status Header Glow — hide the ugly gold/green SVG gradient ═══ */
+.statusHeaderGlow {
+    display: none !important;
+}
+
+/* ═══ Current User Container ═══ */
+.currentUserContainer {
+    background: rgb(var(--theme-color-1)) !important;
+    border: none !important;
+}
+
+.AvatarAndUser {
+    padding: 8px !important;
+}
+
+/* ═══ Friends List Layout ═══ */
+.friendsListContainer {
+    opacity: 1 !important;
+}
+
+.FriendsListContent {
+    background: rgb(var(--theme-color-1)) !important;
+}
+
+.friendlistListContainer {
+    background: rgb(var(--theme-color-1)) !important;
+    background-image: none !important;
+}
+
+.friendListHeaderContainer {
+    box-shadow: none !important;
+}
+
+.friendListFooter {
+    background: rgb(var(--theme-color-1)) !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.06) !important;
+}
+
+/* ═══ Friend Groups ═══ */
+.friendGroup {
+    border: none !important;
+}
+
+.groupName {
+    color: rgba(255, 255, 255, 0.85) !important;
+}
+
+.groupName hr {
+    border-color: rgba(255, 255, 255, 0.06) !important;
+}
+
+.groupCount {
+    color: rgba(255, 255, 255, 0.5) !important;
+}
+
+/* ═══ Friend Entries ═══ */
+.friend:hover {
+    background: rgba(255, 255, 255, 0.05) !important;
+}
+
+.friend.ingame:hover {
+    background: rgba(var(--theme-green), 0.08) !important;
+}
+
+/* ═══ Player Name ═══ */
+.nOdcT-MoOaXGePXLyPe0H {
+    color: inherit !important;
+}
+
+.playerName {
+    color: inherit !important;
+}
+
+/* ═══ Search ═══ */
+.friendSearchInput {
+    background-image: none !important;
+}
+
+/* ═══ Voice ═══ */
+.VoiceIconCtn,
+.VoiceToggleIconCtn {
+    display: none !important;
+}
+
+/* ═══ Quick Access / Favorites ═══ */
+.quickAccessFriends {
+    padding: 6px 8px !important;
+    margin: 0 !important;
+    background: rgba(var(--theme-color-2), 0.6) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06) !important;
+}
+
+.quickAccessFriendsMessage {
+    color: rgba(255, 255, 255, 0.4) !important;
+    font-size: 12px !important;
+}
+
+.quickAccessFriendsMessageDismiss {
+    color: rgb(var(--theme-accent-1)) !important;
+    background: transparent !important;
+    border: 1px solid rgba(var(--theme-accent-1), 0.3) !important;
+    border-radius: 4px !important;
+    padding: 2px 8px !important;
+    font-size: 11px !important;
+    cursor: pointer !important;
+}
+.quickAccessFriendsMessageDismiss:hover {
+    background: rgba(var(--theme-accent-1), 0.1) !important;
+}
+
+.favoriteElement {
+    position: relative !important;
+}
+
+.quickAccessFriend {
+    padding: 8px 10px !important;
+    border-radius: 6px !important;
+    transition: background 0.15s ease !important;
+}
+
+.quickAccessFriend:hover {
+    background: rgba(255, 255, 255, 0.06) !important;
+}
+
+.playerNameQuickAccessContainer {
+    color: rgba(255, 255, 255, 0.75) !important;
+    font-size: 12px !important;
+}
+
+.playerNameQuickAccessContainer .playerName {
+    font-weight: 600 !important;
+    letter-spacing: 0.3px !important;
+}
+
+/* friendStatusHover — subtle glow on hover */
+.friendStatusHover:hover {
+    background: rgba(255, 255, 255, 0.04) !important;
+}
+
+/* ═══ Tabs / Social Container ═══ */
+.socialTabSearchContainer {
+    background: rgb(var(--theme-color-1)) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06) !important;
+}
+
+.socialTabContainer {
+    background: transparent !important;
+}
+
+.socialListTab,
+.friendTab {
+    background-color: transparent !important;
+    box-shadow: none !important;
+}
+
+.activeTab .tabLabel {
+    color: rgba(255, 255, 255, 0.95) !important;
+    font-weight: 600 !important;
+}
+
+.tabLabel {
+    color: rgba(255, 255, 255, 0.55) !important;
+    text-transform: uppercase !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    letter-spacing: 1px !important;
+}
+
+.friendsTabButtonsContainer {
+    display: flex !important;
+    align-items: center !important;
+    gap: 4px !important;
+}
+
+.searchIconButton,
+.addFriendButton {
+    color: rgba(255, 255, 255, 0.5) !important;
+    transition: color 0.15s ease !important;
+}
+
+.searchIconButton:hover,
+.addFriendButton:hover {
+    color: rgba(255, 255, 255, 0.85) !important;
+}
+
+/* ═══ Chat ═══ */
+.ChatTabs {
+    box-shadow: none !important;
+    border: none !important;
+}
+
+.chatWindow {
+    background: rgb(var(--theme-color-1)) !important;
+}
+
+.ChatHistoryContainer {
+    background: rgb(var(--theme-color-2)) !important;
+}
+
+.chatHeader {
+    background: rgb(var(--theme-color-1)) !important;
+}
+
+/* ═══ Chat Rooms ═══ */
+.chatRoomListContainer {
+    background: rgb(var(--theme-color-1)) !important;
+}
+
+.chatSectionTitle {
+    background-color: transparent !important;
+    color: rgba(255, 255, 255, 0.85) !important;
+}
+
+/* ═══ Buttons ═══ */
+.BackToFriendsListButton {
+    background: rgb(var(--theme-color-2)) !important;
+    border: 1px solid rgba(255, 255, 255, 0.12) !important;
+    border-radius: 6px !important;
+}

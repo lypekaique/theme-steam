@@ -1,0 +1,53 @@
+/* Titlebar controls */
+.title-area,
+.title-area .title-area-highlight,
+.title-area .title-area-children {
+    height: 32px !important;
+    mask: unset;
+    -webkit-mask: unset;
+    background: unset;
+}
+div.ModalPosition_TopBar {
+    display: none;
+}
+
+/* Buttons */
+.title-area .title-bar-actions {
+    max-height: unset;
+    height: 32px;
+}
+
+.title-area .title-area-icon {
+    width: 42px;
+    height: 32px;
+}
+.title-area .title-area-icon:hover {
+    background: rgb(var(--theme-color-2));
+}
+
+/* Icons */
+.title-area .title-area-icon .SVGIcon_Button line,
+.title-area .title-area-icon .SVGIcon_Button rect,
+.title-area .title-area-icon .SVGIcon_Button polyline {
+    stroke: rgb(var(--theme-accent-1));
+}
+
+.title-area .title-area-icon:hover .SVGIcon_Button line,
+.title-area .title-area-icon:hover .SVGIcon_Button rect,
+.title-area .title-area-icon:hover .SVGIcon_Button polyline {
+    stroke: rgb(var(--theme-accent-2));
+}
+
+/* Close button */
+.title-area .title-area-icon.closeButton:hover {
+    background: rgb(var(--theme-accent-1));
+}
+.title-area .title-area-icon.closeButton:hover .SVGIcon_Button line {
+    stroke: rgb(var(--theme-color-2));
+}
+
+/* Resize icon */
+.window_resize_grip {
+    opacity: 0 !important;
+}
+

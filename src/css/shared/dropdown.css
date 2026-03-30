@@ -1,0 +1,43 @@
+/* ═══════════════════════════════════════════════
+   DIALOG DROPDOWN — sort/filter buttons
+   Tonalidade: roxo-escuro matching contextmenu
+   ═══════════════════════════════════════════════ */
+.DialogDropDown._DialogInputContainer {
+    background: rgba(24, 22, 46, 0.8) !important;
+    border: 1px solid rgba(100, 65, 130, 0.25) !important;
+    border-radius: 6px !important;
+    color: rgba(255, 255, 255, 0.85) !important;
+    backdrop-filter: blur(12px) !important;
+    -webkit-backdrop-filter: blur(12px) !important;
+    transition: border-color 0.15s ease, background 0.15s ease !important;
+}
+.DialogDropDown._DialogInputContainer:hover {
+    background: rgba(30, 26, 52, 0.85) !important;
+    border-color: rgba(100, 65, 130, 0.4) !important;
+}
+.DialogDropDown._DialogInputContainer:focus {
+    background: rgba(30, 26, 52, 0.85) !important;
+    border-color: rgba(var(--theme-green), 0.7) !important;
+}
+.DialogDropDown_CurrentDisplay {
+    color: rgba(255, 255, 255, 0.85) !important;
+    background-color: transparent !important;
+    padding: 0 !important;
+}
+.DialogDropDown_Arrow svg {
+    fill: rgba(255, 255, 255, 0.5) !important;
+}
+
+.DialogDropDown {
+    background: rgba(24, 22, 46, 0.8) !important;
+    border: 1px solid rgba(100, 65, 130, 0.25) !important;
+    border-radius: 6px !important;
+    color: rgba(255, 255, 255, 0.85) !important;
+    transition: border-color 0.15s ease, background 0.15s ease !important;
+}
+
+.DialogDropDown:hover {
+    background: rgba(30, 26, 52, 0.85) !important;
+    border-color: rgba(100, 65, 130, 0.4) !important;
+}
+

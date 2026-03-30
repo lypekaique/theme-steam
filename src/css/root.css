@@ -1,0 +1,19 @@
+:root {
+    --theme-accent-1: 25, 159, 255;
+    --theme-accent-2: 45, 200, 110;
+    --theme-color-1: 16, 22, 32;
+    --theme-color-2: 20, 28, 40;
+    --theme-color-3: 18, 24, 36;
+    --theme-color-4: 20, 26, 38;
+    --theme-color-5: 30, 40, 56;
+    --theme-color-6: 26, 36, 50;
+    --theme-background: 12, 16, 24;
+    --theme-red: 240, 74, 74;
+    --theme-red-hover: 242, 99, 99;
+    --theme-green: 36, 166, 90;
+    --theme-green-hover: 39, 185, 100;
+    --theme-blue: 75, 137, 239;
+    --theme-blue-hover: 100, 154, 242;
+    --theme-yellow: 239, 180, 75;
+    --theme-yellow-hover: 242, 190, 100;
+}

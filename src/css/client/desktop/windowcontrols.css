@@ -1,0 +1,20 @@
+/*
+! Window Controls — title-area, drag region
+*/
+
+._39oUCO1OuizVPwcnnv88no .qP17eBPXkfezFfexZ4hC3{
+    position: static;
+}
+
+.qP17eBPXkfezFfexZ4hC3 .title-area {
+    z-index: 99999;
+    pointer-events: none;
+}
+.qP17eBPXkfezFfexZ4hC3 .title-area .title-bar-actions {
+    pointer-events: auto;
+    height: 46px;
+}
+.qP17eBPXkfezFfexZ4hC3 .title-area .title-area-icon {
+    pointer-events: auto;
+    height: 46px;
+}

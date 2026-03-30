@@ -1,0 +1,10 @@
+/* Popup menu windows — make window background transparent so border-radius shows */
+html, body {
+    background: transparent !important;
+    overflow: hidden !important;
+}
+
+body > div:first-child {
+    border-radius: 8px !important;
+    overflow: hidden !important;
+}

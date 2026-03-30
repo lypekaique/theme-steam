@@ -1,0 +1,234 @@
+.DialogBodyText {
+    padding: 0 !important;
+    margin-bottom: 10px !important;
+    color: rgba(255, 255, 255, 0.85) !important;
+}
+
+.DialogContent {
+    background: linear-gradient(
+        135deg,
+        rgba(12, 16, 24, 0.95) 0%,
+        rgba(20, 18, 40, 0.95) 40%,
+        rgba(50, 28, 45, 0.95) 70%,
+        rgba(90, 50, 35, 0.95) 100%
+    ) !important;
+    backdrop-filter: blur(20px) saturate(1.4) !important;
+    -webkit-backdrop-filter: blur(20px) saturate(1.4) !important;
+    border: 1px solid rgba(100, 65, 130, 0.3) !important;
+    border-radius: 12px !important;
+    padding: 24px !important;
+    color: rgba(255, 255, 255, 0.85) !important;
+    box-shadow:
+        0 12px 40px rgba(0, 0, 0, 0.6),
+        inset 0 1px 0 rgba(255, 255, 255, 0.06) !important;
+}
+
+.DialogContentTransition {
+    background: transparent !important;
+    width: unset !important;
+    max-width: unset !important;
+}
+
+.DialogInnerBody {
+    padding: 0 !important;
+}
+
+.DialogHeader {
+    font-weight: 700 !important;
+    font-size: 18px !important;
+    text-transform: none !important;
+    padding: 0 !important;
+    margin: 0 0 16px 0 !important;
+    color: rgba(255, 255, 255, 0.95) !important;
+}
+
+.DialogHeaderSubtitle {
+    color: rgba(255, 255, 255, 0.7) !important;
+    letter-spacing: 0 !important;
+    font: inherit !important;
+    margin-left: 10px !important;
+}
+
+.DialogFooter {
+    padding-top: 16px !important;
+    margin-top: 8px !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.06) !important;
+}
+
+.DialogControlsSection {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+    padding: 12px !important;
+    border-radius: 8px !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    background: rgb(var(--theme-color-2)) !important;
+}
+
+.DialogControlsSectionHeader {
+    font-weight: 600 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    color: rgba(255, 255, 255, 0.85) !important;
+}
+
+.DialogButton {
+    background: rgb(var(--theme-color-2)) !important;
+    border: 1px solid rgba(255, 255, 255, 0.12) !important;
+    border-radius: 6px !important;
+    box-shadow: none !important;
+    background-image: none !important;
+    color: rgba(255, 255, 255, 0.9) !important;
+    padding: 8px 12px !important;
+}
+
+.DialogButton:hover {
+    background: rgb(var(--theme-color-5)) !important;
+    border-color: rgba(255, 255, 255, 0.18) !important;
+}
+
+.DialogButton:active {
+    background: rgb(var(--theme-color-1)) !important;
+}
+
+.DialogButton.Primary {
+    border-color: rgba(var(--theme-green), 0.7) !important;
+}
+
+.DialogButton.Primary:hover {
+    border-color: rgba(var(--theme-green), 1) !important;
+}
+
+.DialogButton.Disabled,
+.DialogButton:disabled {
+    opacity: 0.6 !important;
+    filter: none !important;
+}
+
+.DialogCheckbox {
+    width: 16px !important;
+    height: 16px !important;
+    border-radius: 4px !important;
+    background: rgb(var(--theme-color-2)) !important;
+    border: 1px solid rgba(255, 255, 255, 0.12) !important;
+    box-shadow: none !important;
+    margin: 0 !important;
+    flex-shrink: 0 !important;
+}
+
+.DialogCheckbox.Active {
+    background: rgba(var(--theme-green), 0.2) !important;
+    border-color: rgba(var(--theme-green), 0.9) !important;
+}
+
+.DialogCheckbox.Disabled {
+    opacity: 0.6 !important;
+    filter: none !important;
+}
+
+.DialogCheckbox > svg {
+    display: none !important;
+}
+
+.DialogCheckbox_Container {
+    background-color: transparent !important;
+    box-shadow: none !important;
+    padding: 6px 0 !important;
+    margin-bottom: 4px !important;
+    color: rgba(255, 255, 255, 0.85) !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+}
+
+.DialogInput {
+    height: unset !important;
+    background: rgb(var(--theme-color-2)) !important;
+    border: 1px solid rgba(255, 255, 255, 0.12) !important;
+    border-radius: 6px !important;
+    box-shadow: none !important;
+    color: rgba(255, 255, 255, 0.9) !important;
+    padding: 8px 10px !important;
+}
+
+.DialogInput:focus {
+    outline: none !important;
+    border-color: rgba(var(--theme-green), 0.9) !important;
+}
+
+.DialogInputLabelGroup {
+    margin: 0 !important;
+}
+
+.DialogInput_Wrapper {
+    gap: 12px !important;
+}
+
+.DialogLabel {
+    color: rgba(255, 255, 255, 0.85) !important;
+    text-transform: none !important;
+    margin: 0 !important;
+}
+
+/* ═══ Dialog Sub Headers ═══ */
+.DialogSubHeader,
+.SettingsDialogSubHeader {
+    font-weight: 600 !important;
+    color: rgba(255, 255, 255, 0.85) !important;
+}
+
+/* ═══ Radio / Round Checkbox ═══ */
+.DialogRoundCheckboxField {
+    width: unset !important;
+    height: unset !important;
+    margin-right: 8px !important;
+}
+
+.DialogRoundCheckboxField_Control {
+    width: 16px !important;
+    height: 16px !important;
+    border-radius: 50% !important;
+    background: rgb(var(--theme-color-2)) !important;
+    border: 1px solid rgba(255, 255, 255, 0.12) !important;
+    box-shadow: none !important;
+}
+
+.DialogRoundCheckboxField_Control.Active {
+    background: rgba(var(--theme-green), 0.2) !important;
+    border-color: rgba(var(--theme-green), 0.9) !important;
+}
+
+.DialogRoundCheckboxField_OuterCircle {
+    display: none !important;
+}
+
+/* ═══ Slider ═══ */
+.DialogSlider_Container {
+    background-color: transparent !important;
+}
+
+.DialogSlider_Grabber {
+    box-shadow: none !important;
+    background: rgb(var(--theme-green)) !important;
+    border-radius: 50% !important;
+}
+
+.DialogSlider_Slider {
+    box-shadow: none !important;
+}
+
+.DialogSlider_Value {
+    background: rgba(var(--theme-green), 0.4) !important;
+}
+
+/* ═══ Toggle Label ═══ */
+.DialogToggle_Label {
+    color: rgba(255, 255, 255, 0.85) !important;
+}
+
+/* ═══ Column Layout ═══ */
+._DialogColLayout {
+    gap: 12px !important;
+    justify-content: end !important;
+}
+

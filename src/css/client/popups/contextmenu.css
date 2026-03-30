@@ -1,0 +1,325 @@
+/* ═══════════════════════════════════════════════
+   DROPDOWN / CONTEXT MENU — cascata style
+   Tonalidade: azul-escuro → roxo → quente (match do tema)
+   ═══════════════════════════════════════════════ */
+
+/* ─── Popup body transparency ─── */
+._14wqdluDeDnnEcg3OSLEmd {
+    background: transparent !important;
+}
+
+.ContextMenuPopupBody {
+    background: transparent !important;
+    box-sizing: border-box !important;
+}
+
+/* ─── Outer container ─── */
+.PP7LM0Ow1K5qkR8WElLpt {
+    background: transparent !important;
+    border: 1px solid rgba(100, 65, 130, 0.3) !important;
+    border-radius: 10px !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-width: 0 !important;
+    box-shadow:
+        0 8px 32px rgba(0, 0, 0, 0.55),
+        0 0 0 1px rgba(80, 50, 110, 0.15),
+        inset 0 1px 0 rgba(255, 255, 255, 0.04) !important;
+    overflow: hidden !important;
+}
+
+/* ─── Inner menu body ─── */
+._2EstNjFIIZm_WUSKm5Wt7n {
+    background: linear-gradient(
+        165deg,
+        rgba(24, 22, 46, 0.95) 0%,
+        rgba(20, 18, 38, 0.97) 50%,
+        rgba(28, 20, 36, 0.97) 100%
+    ) !important;
+    backdrop-filter: blur(20px) saturate(1.4) !important;
+    -webkit-backdrop-filter: blur(20px) saturate(1.4) !important;
+    padding: 5px !important;
+    border-radius: 10px !important;
+    min-width: 180px !important;
+    box-shadow: none !important;
+}
+
+/* ─── Menu item ─── */
+._1n7Wloe5jZ6fSuvV18NNWI {
+    padding: 7px 14px !important;
+    margin: 1px 0 !important;
+    border-radius: 6px !important;
+    color: rgba(255, 255, 255, 0.78) !important;
+    font-size: 13px !important;
+    font-weight: 400 !important;
+    line-height: 1.4 !important;
+    background: transparent !important;
+    border: none !important;
+    transition: background 0.15s ease, color 0.15s ease !important;
+    box-sizing: border-box !important;
+    display: block !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+}
+
+._1n7Wloe5jZ6fSuvV18NNWI:hover {
+    background: rgba(var(--theme-green), 0.12) !important;
+    color: rgb(var(--theme-green)) !important;
+}
+
+._1n7Wloe5jZ6fSuvV18NNWI:active {
+    background: rgba(var(--theme-green), 0.2) !important;
+    color: rgb(var(--theme-green)) !important;
+}
+
+._1n7Wloe5jZ6fSuvV18NNWI._18z-3vkWndCBO5WJgFldRK {
+    background: rgba(var(--theme-green), 0.1) !important;
+    color: rgb(var(--theme-green)) !important;
+}
+
+/* ─── Submenu arrow ─── */
+._1n7Wloe5jZ6fSuvV18NNWI._2RlEO6dx1vo3OB7EFJnzDi ._114nFoGF7tZ4PpremDP2w0 {
+    margin: 0 !important;
+    width: 24px !important;
+    height: 100% !important;
+    top: 0 !important;
+    right: 0 !important;
+    position: absolute !important;
+}
+
+._1n7Wloe5jZ6fSuvV18NNWI._2RlEO6dx1vo3OB7EFJnzDi .SVGIcon_DownArrowContextMenu {
+    fill: rgba(255, 255, 255, 0.4) !important;
+    transform: rotate(-90deg) !important;
+    width: 10px !important;
+    height: 10px !important;
+    filter: none !important;
+}
+
+._1n7Wloe5jZ6fSuvV18NNWI._2RlEO6dx1vo3OB7EFJnzDi:hover .SVGIcon_DownArrowContextMenu {
+    fill: rgb(var(--theme-green)) !important;
+}
+
+/* ─── Separators ─── */
+.WUOrULWKkGLl3ZUQdDXg8,
+.IjIBR_wDDi2N77Oz4KAT4,
+._21GPYlKBCLsHQpTsHw_RL_ {
+    height: 1px !important;
+    margin: 4px 12px !important;
+    padding: 0 !important;
+    border: none !important;
+    border-radius: 0 !important;
+    background: linear-gradient(
+        90deg,
+        transparent 0%,
+        rgba(120, 80, 160, 0.2) 20%,
+        rgba(120, 80, 160, 0.25) 50%,
+        rgba(120, 80, 160, 0.2) 80%,
+        transparent 100%
+    ) !important;
+}
+
+.WUOrULWKkGLl3ZUQdDXg8:first-of-type,
+.IjIBR_wDDi2N77Oz4KAT4:first-of-type,
+.WUOrULWKkGLl3ZUQdDXg8:last-of-type,
+.IjIBR_wDDi2N77Oz4KAT4:last-of-type {
+    display: none !important;
+}
+
+._2jXHP0742MyApMUVUM8IFn._21GPYlKBCLsHQpTsHw_RL_ {
+    border-bottom: none !important;
+    padding: 0 !important;
+}
+
+/* ─── Submenu header ─── */
+._3pofGqV0buiKAfMPEs3_82 {
+    background: transparent !important;
+}
+
+/* ─── Checkbox items ─── */
+._2jXHP0742MyApMUVUM8IFn {
+    color: rgba(255, 255, 255, 0.78) !important;
+    font-weight: 400 !important;
+    font-size: 13px !important;
+}
+
+._2jXHP0742MyApMUVUM8IFn._2uiDecKkKjAq7nimy3uLhG {
+    background: transparent !important;
+}
+
+._2jXHP0742MyApMUVUM8IFn._2uiDecKkKjAq7nimy3uLhG:hover {
+    background: rgba(var(--theme-green), 0.12) !important;
+    color: rgb(var(--theme-green)) !important;
+}
+
+/* ─── New badge ─── */
+._3EvKu7VyTGMoDtbyugKQ5H {
+    padding: 0 6px !important;
+    border-radius: 4px !important;
+    background-color: rgba(var(--theme-green), 0.25) !important;
+    color: rgb(var(--theme-green)) !important;
+    font-size: 10px !important;
+    font-weight: 600 !important;
+}
+
+/* ─── Generic fallback selectors ─── */
+body.DesktopUI .PP7LM0Ow1K5qkR8WElLpt {
+    background: transparent !important;
+}
+
+body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n {
+    background: linear-gradient(
+        165deg,
+        rgba(24, 22, 46, 0.95) 0%,
+        rgba(20, 18, 38, 0.97) 50%,
+        rgba(28, 20, 36, 0.97) 100%
+    ) !important;
+    backdrop-filter: blur(20px) saturate(1.4) !important;
+    -webkit-backdrop-filter: blur(20px) saturate(1.4) !important;
+    border: 1px solid rgba(100, 65, 130, 0.3) !important;
+    border-radius: 10px !important;
+    box-shadow:
+        0 8px 32px rgba(0, 0, 0, 0.55),
+        inset 0 1px 0 rgba(255, 255, 255, 0.04) !important;
+    padding: 5px !important;
+}
+
+body.DesktopUI ._1n7Wloe5jZ6fSuvV18NNWI {
+    padding: 7px 14px !important;
+    border-radius: 6px !important;
+    color: rgba(255, 255, 255, 0.78) !important;
+    font-weight: 400 !important;
+}
+
+body.DesktopUI ._1n7Wloe5jZ6fSuvV18NNWI:hover {
+    background: rgba(var(--theme-green), 0.12) !important;
+    color: rgb(var(--theme-green)) !important;
+}
+
+/* ─── Popup window body transparency ─── */
+body:has(> [class*="contextMenu"]),
+body:has(> [class*="ContextMenu"]),
+body:has(> div > [class*="contextMenu"]),
+body:has(> div > [class*="ContextMenu"]),
+body:has(> [class*="popup_menu"]),
+body:has(> div > [class*="popup_menu"]),
+body:has(> [id*="dropdownmenu"]),
+body:has(> div > [id*="dropdownmenu"]),
+body:has(> [class*="DialogMenu"]),
+body:has(> div > [class*="DialogMenu"]),
+body:has(> #contextMenu),
+body:has(> div > #contextMenu),
+body:has(> div > [class*="DialogDropDown_Menu"]),
+body:has(> [class*="DialogDropDown_Menu"]) {
+    background: transparent !important;
+    overflow: hidden !important;
+}
+
+/* ═══ Nav dropdown popups (LOJA, BIBLIOTECA, USERNAME, etc.) ═══ */
+body:has(> div:only-child > a + a) {
+    background: transparent !important;
+    overflow: hidden !important;
+}
+
+body > div:only-child:has(> a + a) {
+    background: linear-gradient(
+        165deg,
+        rgba(24, 22, 46, 0.95) 0%,
+        rgba(20, 18, 38, 0.97) 50%,
+        rgba(28, 20, 36, 0.97) 100%
+    ) !important;
+    backdrop-filter: blur(20px) saturate(1.4) !important;
+    -webkit-backdrop-filter: blur(20px) saturate(1.4) !important;
+    border: 1px solid rgba(100, 65, 130, 0.3) !important;
+    border-radius: 10px !important;
+    box-shadow:
+        0 8px 32px rgba(0, 0, 0, 0.55),
+        0 0 0 1px rgba(80, 50, 110, 0.15),
+        inset 0 1px 0 rgba(255, 255, 255, 0.04) !important;
+    padding: 5px !important;
+}
+
+body > div:only-child > a {
+    display: block !important;
+    padding: 7px 14px !important;
+    margin: 1px 0 !important;
+    border-radius: 6px !important;
+    color: rgba(255, 255, 255, 0.78) !important;
+    font-size: 13px !important;
+    text-decoration: none !important;
+    transition: background 0.15s ease, color 0.15s ease !important;
+}
+
+body > div:only-child > a:hover {
+    background: rgba(var(--theme-green), 0.12) !important;
+    color: rgb(var(--theme-green)) !important;
+}
+
+body > div:only-child > a:active {
+    background: rgba(var(--theme-green), 0.2) !important;
+    color: rgb(var(--theme-green)) !important;
+}
+
+/* ═══ Supernav / TabContent popups ═══ */
+[class*="supernav"],
+[class*="SuperNav"],
+[class*="TabContent"],
+[class*="mainmenu"],
+[class*="MainMenu"] {
+    background: linear-gradient(
+        165deg,
+        rgba(24, 22, 46, 0.95) 0%,
+        rgba(20, 18, 38, 0.97) 50%,
+        rgba(28, 20, 36, 0.97) 100%
+    ) !important;
+    backdrop-filter: blur(20px) saturate(1.4) !important;
+    -webkit-backdrop-filter: blur(20px) saturate(1.4) !important;
+    border: 1px solid rgba(100, 65, 130, 0.3) !important;
+    border-radius: 10px !important;
+    box-shadow:
+        0 8px 32px rgba(0, 0, 0, 0.55),
+        inset 0 1px 0 rgba(255, 255, 255, 0.04) !important;
+    padding: 5px !important;
+}
+
+body:has(> [class*="supernav"]),
+body:has(> [class*="SuperNav"]),
+body:has(> [class*="TabContent"]),
+body:has(> [class*="mainmenu"]),
+body:has(> [class*="MainMenu"]) {
+    background: transparent !important;
+    overflow: hidden !important;
+}
+
+/* ═══ Popup overlays (ModalPosition) ═══ */
+.ModalPosition [class*="Menu"],
+.ModalPosition [class*="menu"] {
+    background: linear-gradient(
+        165deg,
+        rgba(24, 22, 46, 0.95) 0%,
+        rgba(20, 18, 38, 0.97) 50%,
+        rgba(28, 20, 36, 0.97) 100%
+    ) !important;
+    backdrop-filter: blur(20px) saturate(1.4) !important;
+    -webkit-backdrop-filter: blur(20px) saturate(1.4) !important;
+    border: 1px solid rgba(100, 65, 130, 0.3) !important;
+    border-radius: 10px !important;
+    box-shadow:
+        0 8px 32px rgba(0, 0, 0, 0.55),
+        inset 0 1px 0 rgba(255, 255, 255, 0.04) !important;
+}
+
+/* ═══ Links inside menus ═══ */
+[class*="contextMenu"] svg,
+[class*="ContextMenu"] svg {
+    fill: currentColor;
+}
+
+[class*="contextMenu"] a,
+[class*="ContextMenu"] a {
+    color: inherit !important;
+}
+
+[class*="contextMenu"] a:hover,
+[class*="ContextMenu"] a:hover {
+    color: rgb(var(--theme-green)) !important;
+}

@@ -1,0 +1,18 @@
+/* ═══════════════════════════════════════════════
+   libraryroot.custom.css — Steam main window (^Steam$)
+   ═══════════════════════════════════════════════ */
+
+/* Desktop */
+@import url("./client/desktop/titlebar.css");
+@import url("./client/desktop/rootmenu.css");
+@import url("./client/desktop/navigation.css");
+@import url("./client/desktop/urlbar.css");
+@import url("./client/desktop/userpanel.css");
+@import url("./client/desktop/windowcontrols.css");
+
+/* Library */
+@import url("./client/library/library.css");
+@import url("./client/library/home.css");
+@import url("./client/library/gamepage.css");
+@import url("./client/library/sidebar.css");
+@import url("./client/download/download.css");
